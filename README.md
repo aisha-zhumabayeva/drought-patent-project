@@ -20,7 +20,7 @@ WRDS US Patents (Wharton Research Data Services, 2026) lists every US patent wit
 
 4) We then compare their stock returns from July to the following June after subtracting the market return.
 
-**Main results**
+**Main results
 
 Firms in the top group beat firms without patents by 8.1 percentage points a year when we add up the monthly returns. 
 When we compare firms of similar size, book-to-market ratio, research and development (R&D) spending and profitability the gap is still 5.4 points (p = 0.002). 
