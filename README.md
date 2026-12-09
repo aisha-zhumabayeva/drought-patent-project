@@ -12,7 +12,7 @@ WRDS US Patents (Wharton Research Data Services, 2026) lists every US patent wit
 
 **Methods**
 
-1) We test whether US companies that receive more patents earn higher stock returns in the following year. 
+1) We test whether US companies that receive more patents earn higher stock returns in the following year. We also test whether the stock market misprices innovation.
 
 2) We combine WRDS US Patents, Compustat and CRSP for 24,154 firm-years (one company in one year) from 2011 to 2019. Each year at the end of June, the date used by Hirshleifer, Hsu and Li (2013), we place firms that received no patents in the previous calendar year in one group. 
 
@@ -22,10 +22,10 @@ WRDS US Patents (Wharton Research Data Services, 2026) lists every US patent wit
 
 **Main results**
 
-**Returns by patent group**
-
-Average 12-month market-adjusted returns are -1.0% for firms without patents and 1.7%, 3.2% and 7.1% for the Low, Mid and High groups. The gap between the High and None groups is 8.1 percentage points. 
-
-The median return gives a smaller gap. The median High firm earns 2.4% against -1.8% for None firms. This is a gap of only 4.3 points. A few large winners raise the High mean above the median.
-
-Half of all firm-years earn between -23.1% and 24.6%. Weighting firms by market value gives a gap of 8.9 points. With this weighting the Mid group earns 4.9% and the High group 7.7%. Compounding the monthly returns gives a gap of 5.5 points.
+Firms in the top group beat firms without patents by 8.1 percentage points a year when we add up the monthly returns. 
+When we compare firms of similar size, book-to-market ratio, research and development (R&D) spending and profitability the gap is still 5.4 points (p = 0.002). 
+A p-value below 0.05 means that a gap of this size would be unlikely if the true gap were zero. 
+Firms in the same year share market conditions, so we also run this comparison separately for each year and treat each year as one observation. 
+The gap then averages 4.7 points and is not statistically significant (p = 0.152). 
+When we compound the monthly returns the gap between similar firms is 3.0 points (not statistically significant). 
+After adjusting for risk the monthly return of the top group over firms without patents is 0.50% when every stock counts equally (p = 0.006). 
