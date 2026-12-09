@@ -24,7 +24,7 @@ WRDS US Patents (Wharton Research Data Services, 2026) lists every US patent wit
 
 **Returns by patent group**
 
-Average 12-month market-adjusted returns rise across the groups. They are -1.0% for firms without patents and 1.7%, 3.2% and 7.1% for the Low, Mid and High groups. The gap between the High and None groups is 8.1 percentage points. 
+Average 12-month market-adjusted returns are -1.0% for firms without patents and 1.7%, 3.2% and 7.1% for the Low, Mid and High groups. The gap between the High and None groups is 8.1 percentage points. 
 
 The median return gives a smaller gap. The median High firm earns 2.4% against -1.8% for None firms. This is a gap of only 4.3 points. A few large winners raise the High mean above the median.
 
